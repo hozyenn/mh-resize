@@ -1,0 +1,176 @@
+﻿MH RESIZE FREE FULL 3.10 FOR ILLUSTRATOR ON WINDOWS
+One design in, one new document out, with an artboard for every size you pick.
+
+TRY IT WITHOUT INSTALLING
+In Illustrator: File > Scripts > Other Script, then choose "MH Resize Free Full.jsx".
+This is the simple window version. It uses the same layout engine as the panel.
+
+INSTALL THE PANEL (WINDOWS)
+1. Right-click the ZIP, choose Extract All, and open the new folder. It does not work from inside the ZIP.
+2. Close Illustrator.
+3. Double-click "Install on Windows.bat". If Windows shows "Windows protected your PC", click
+   More info, then Run anyway. No administrator rights are needed.
+4. Open Illustrator and choose Window > Extensions > MH Resize Free Full. On some versions the menu is
+   "Extensions (Legacy)".
+If the installer says the PC does not let you save the Adobe setting, your IT department has blocked it.
+Give them "Note for IT.txt". Until then, use "MH Resize Free Full.jsx" as described above; it needs no installation.
+The installer turns on an Adobe setting that lets Adobe apps load unsigned panels. It applies to
+every Adobe app on your account, so only install panels you trust. The uninstaller turns it off,
+which also stops any other unsigned panels you use.
+
+USE
+1. Open your design and click the artboard you want to resize.
+2. Optional: open Layers and correct any object that is taken for the wrong thing.
+3. Open Sizes, pick what you need (+ adds your own size). Your original file is never changed.
+   Search looks through every tab at once: try story, roll up, 1080x1920 or a4.
+   "Deselect all" clears every size in every tab.
+4. Optional: open Preview to see the real result for each size before you create anything. Change the
+   spacing, sizes, lines, kashida or flip there, and the picture follows. Layout and Logo under "This
+   size only" are remembered for that size. Illustrator opens a temporary document for this and closes it
+   when you leave Preview. Your design is not changed.
+5. When your sizes come from different titles, choose under "Open in" how to open them: One file, By tab (a
+   file for Social, one for Print) or By title (a file for Instagram, one for Roll ups). All the artboards of
+   a title are together in its file. Result shows them under the same headings, and Show file brings one to
+   the front. Edits, Update and Export work across all the files. Illustrator calls new files Untitled until
+   you save them; the files you export carry the title.
+   Press Create. The Result view lists the artboards. Click one to jump to it. The arrows beside it try other
+   arrangements on the same artboard.
+6. Open Settings to change sizes, spacing, lines, kashida or flip, then press "Update these artboards".
+   Do this before you adjust things by hand: the arrows and Update move every object again (Ctrl+Z
+   undoes it). They stop working when the new document, or Illustrator, is closed.
+7. Adjust by hand if needed, then export from the Result view: choose PDF, AI, PNG or JPG (one or
+   more), and for PDF and AI one file per size or one file for all. The files hold the artboards as
+   they are at that moment. Exporting again replaces the files from the same session, never others.
+
+IMAGE EXPORT (PNG, JPG)
+- Resolution: 72 ppi keeps the exact pixel size, so 1080x1080 stays 1080x1080. Use it for digital.
+  150 and 300 ppi make more pixels: 1080x1080 becomes 4500x4500 at 300. Use them for print.
+- Very large pieces are saved at the highest resolution an image file can take; the panel says so.
+- Background: Transparent or White. Transparent shows only where nothing covers the artboard. For the
+  logo and copy alone, set the Background (and Shading) to "Leave out" in Layers, then press Create.
+- JPG cannot be transparent and is always saved on white.
+
+GET BETTER RESULTS
+- Group the parts of a logo, an illustration or a button (Ctrl+G).
+- Crop the background photo with a rectangle clipping mask, as usual. The tool may show more of the
+  photo than your crop does, so wide sizes get the whole scene.
+- Keep text live. Outlined text is read as a shape: name it with [text] in the Layers panel.
+- Name objects in Illustrator's Layers panel and the tool reads them directly:
+  Logo, Tagline, Sub tagline, Main object, T&Cs, Background, Website, CTA
+- Other roles can be set with a tag in the name:
+  [main] main object   [photo] other picture   [text]   [shade] shading over the picture   [band] colour band
+  [strip] edge strip   [decor] decoration   [skip] leave out
+  [tl] [tc] [tr] [ml] [mc] [mr] [bl] [bc] [br] pin to that corner, side or the centre
+
+PRINT SIZES
+The Print tab is in real size, except Backdrops. Backdrops and the Outdoor Media tab are drawn at 1:10, because
+Illustrator's canvas stops at about 578 cm: artboard names end in "(1-10)". Print those at 1000%.
+Roll ups are 215 cm high: 200 cm to look at, and 15 cm at the foot that goes inside the base. Suppliers
+differ from 8 to 21 cm, so ask yours, and add your own size with + if it is not the same.
+The background still fills to the edge. Guides never print. If you don't see them, choose
+View > Guides > Show Guides.
+Width always comes first. Artboards have no bleed, so add what your printer asks for.
+For print, export PDF. PNG and JPG can be 72, 150 or 300 ppi.
+Each file type goes into a folder of its own inside the one you choose: AI, PDF, PNG, JPG.
+
+THREE SIZE SLIDERS: LOGO, TAGLINE, MAIN OBJECT
+Each goes from 0 to 100%, for all sizes. 100% is the full width of the artboard inside the safe area, or
+as close to it as the height allows. On Auto the tool chooses; click the percentage to go back to Auto.
+- The sliders are in Preview and, after Create, in Settings: press "Update these artboards" to use them.
+- The order and the alignment are always those of your design. The main object makes room first when the
+  logo or the tagline gets larger; only close to 100% do the other texts get a little smaller too.
+- The tagline has its own scale for each choice of Lines and Kashida. A new choice starts on Auto.
+- When the main object is part of the background photo, its slider shows the photo closer or wider.
+- The arrows on both sides of the preview go through the different layouts for that size.
+
+LOGO VERSIONS
+In Layers, press Upload and choose your logo files (.ai, .eps, .pdf, .svg or .png; a file with one
+version on each artboard is fine), or select a logo in Illustrator and press Use selection. They are
+saved on this computer for every design. The object marked "Logo" in Layers is then replaced on
+each artboard by the version that suits it:
+  Logo wide         square and nearly square sizes: 1:1, 4:5, 300x250   (your widest logo)
+  Logo Vertical     very tall sizes: stories, banners, roll-ups        (your portrait logo)
+  Logo Normal       landscape and rectangle sizes, and wide banners    (your normal logo)
+The panel sorts them by shape when you upload; change the menu under a logo if it guessed wrong. If
+that logo would disappear against the background, another version is used.
+In Result, use the menu under the artboard to choose another one; Auto goes back. Preview has the same menu.
+
+YOUR OWN SIZES
+Press + beside the size tabs. Give the size a name if you like, enter width and height, and press Add.
+The name is used for the artboard, its layer and the exported files. To name a size you added before,
+add it again with the name.
+
+COLOURS
+The panel follows Illustrator's own light or dark interface, with blue buttons. In Settings > Colours you
+can pick any colour for the panel and any for the buttons. Text adjusts by itself so it stays readable.
+
+FREE SPACE
+Logo, text and products stay inside a guide, so apps, buttons and cutting do not cover them. Each size has
+its own guide, which can differ on each side: a Story keeps 269 px free at the top and 672 px at the foot,
+where the app puts its own buttons. Guides never print or export.
+Platforms change their layout often. Check important work in the app before you publish it.
+The Spacing setting changes the distance between objects, not the guide.
+
+MAIN OBJECT
+The product, person or scene the design is about. The tool finds it by itself when it is large enough. If it
+does not, choose "Main object" for it in Layers. It always gets most of the room: the logo and the
+copy become smaller, step by step, until it is large. A photo of a whole scene stays behind the copy.
+
+CTA AND WEBSITE
+In Layers, the boxes decide whether the CTA and the website are in your sizes. Clear a box to leave it out
+everywhere, also when the design has one. The same switches are in Preview.
+To use artwork of your own, press Upload and choose a file, or select it in Illustrator and press Selection.
+It replaces the one in the design, or is added below the copy when the design has none. It is saved on this
+computer until you remove it with the x.
+
+FLIP
+Sides: the copy and the picture change sides. Words and products are not mirrored, so they stay readable.
+Picture: left and right of the background photo are swapped. Check it for words and logos in the photo.
+Use Sides for wide sizes. Tall and square sizes have the copy in the middle, so use Picture there. Both are
+in Preview and Settings for all sizes, and in Result beside each artboard. They are off again for the next design.
+
+KASHIDA
+Switch it on or off with the Kashida box in Preview or Settings. It works apart from the number of lines.
+Arabic taglines in 2 or 3 lines are stretched with kashida, so every line starts and ends at the same
+width. A line count that would need very long strokes is not picked automatically; choose it with the
+arrows in Result if you want it. Text with mixed sizes, fonts or colours is left as it is.
+
+TAGLINE LINES
+Text marked "Tagline" in Layers is set in 1, 2 or 3 lines. With Lines on Auto, each artboard gets the number
+that makes it largest without squeezing the rest. Choose 1, 2 or 3 to use that everywhere. Change it per artboard with the arrows in Result; Auto goes back. It must
+be live text (not outlined) and not inside a group. When the shape of the artboard is the same as
+your design, your own line breaks are kept.
+
+PINNING
+In Layers, the small square beside an object pins it to a corner, a side or the centre of every size.
+Click an object's name to select it in Illustrator. It works the other way round too: what you select in
+Illustrator is marked in the list while Layers is open.
+
+WHERE THINGS GO
+Every design follows the same placement rules, chosen by the ratio of the artboard:
+  Landscape     picture on one side; logo, tagline, sub tagline and T&Cs on the other
+  Square, 4:5   logo, tagline and sub tagline on top; T&Cs along the bottom
+  Story, tall   logo, tagline and sub tagline on top; T&Cs, website and CTA at the foot
+  Flat banner   picture, then logo, text and website side by side
+Parts that a design does not have are simply left out. A product photo takes the free space, several
+products are set out again to suit it, prices and other texts follow the tagline, and footer bars
+keep their edge with everything on them. If a photo is too narrow for a landscape, it fades into a
+plain colour taken from the design.
+If something lands in the wrong place, correct its name in Layers.
+
+SALE POSTERS
+A design made of centred rows with an edge-to-edge colour band (logo, offer, big number, terms) is
+laid out row by row: each row grows to fill the artboard, the band keeps running edge to edge, and
+the terms move to the bottom. On banners the rows become columns.
+
+GOOD TO KNOW
+- Pictures that would hang over an artboard get a clipping mask. Release it to adjust the crop.
+- Shadows and other live effects scale only if "Scale Strokes & Effects" is on in
+  Illustrator's preferences.
+- Very flat sizes such as 728 x 90 usually need less text. The result list points this out.
+- Sizes are listed at the top of presets.js inside Panel/com.mh.resize.full/jsx, but the engine uses the copy at
+  the top of engine.jsx and of "MH Resize Free Full.jsx". To change the script's list, edit that copy.
+  For the panel, edit presets.js, then install again.
+
+THANKS
+Thanks to Ahmed Ota, whose OTA Resize tool helped create this.

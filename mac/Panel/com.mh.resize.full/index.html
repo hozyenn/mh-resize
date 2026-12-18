@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MH Resize Free Full</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="doc"><b>No design open</b><span></span></div>
+  <button id="refresh" class="icon" title="Refresh" aria-label="Refresh"><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5V5h-2.5"/></svg></button>
+</header>
+<nav id="views" role="tablist">
+  <button role="tab" data-v="sizes">Sizes</button>
+  <button role="tab" data-v="layers">Layers</button>
+  <button role="tab" data-v="preview">Preview</button>
+  <button role="tab" data-v="result">Result</button>
+</nav>
+<main>
+  <section data-view="sizes">
+    <div id="top">
+      <div id="find">
+        <label><svg viewBox="0 0 16 16"><path d="M11.5 7a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0zM10.3 10.3L14 14"/></svg><input id="q" type="text" maxlength="40" placeholder="Search all sizes" aria-label="Search all sizes" spellcheck="false" autocomplete="off"><button id="qx" class="icon" type="button" title="Clear the search" aria-label="Clear the search" hidden><svg viewBox="0 0 16 16"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg></button></label>
+        <button id="none" class="soft" title="Deselect every size, in all tabs">Deselect all</button>
+      </div>
+      <div id="tabs" role="tablist"></div>
+    </div>
+    <form id="custom" hidden>
+      <input id="cn" type="text" maxlength="40" placeholder="Name, for example Entrance screen" aria-label="Name of the size" dir="auto">
+      <input id="cw" type="number" step="any" placeholder="Width" aria-label="Custom width">
+      <input id="ch" type="number" step="any" placeholder="Height" aria-label="Custom height">
+      <select id="cu" aria-label="Unit"><option>px</option><option>cm</option></select>
+      <button class="soft">Add</button>
+    </form>
+    <div id="sizes"></div>
+  </section>
+  <section data-view="layers" hidden>
+    <div class="head"><span>Logo versions</span><button class="text" id="logoSel" title="Save the artwork selected in Illustrator">Use selection</button><button class="text" id="logoAdd">Upload</button></div>
+    <div id="logos"></div>
+    <p id="logoHint" hidden>Wide: square and nearly square sizes. Vertical: very tall sizes, such as stories and flags. Normal: landscape and rectangles.</p>
+    <label class="pick" id="logoUse"><input type="checkbox" id="useLogos"> Pick the best one for each size</label>
+    <div class="head"><span>CTA and website</span></div>
+    <div id="parts"></div>
+    <div class="head"><span>Objects in this design</span><button class="text" id="read">Read again</button></div>
+    <div id="map"></div>
+  </section>
+  <section data-view="preview" hidden>
+    <div id="pvPick"><select id="pvSize" aria-label="Size to preview"></select></div>
+    <div id="pvStage"><button class="icon" id="pvPrev" title="Previous layout" aria-label="Previous layout" hidden><svg viewBox="0 0 16 16"><path d="M10 4L6 8l4 4"/></svg></button><div id="pvBoard" hidden><img id="pvImg" alt="Preview of this size"><i id="pvGuide"></i></div><div id="pvEmpty" class="empty"></div><button class="icon" id="pvNext" title="Next layout" aria-label="Next layout" hidden><svg viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></button></div>
+    <div id="pvTurn" aria-live="polite"></div>
+    <div id="pvNotes"></div>
+    <div id="pvOwn" hidden>
+      <div class="head"><span>This size only</span><button class="text" id="pvReset" hidden>Reset</button></div>
+      <div class="set" id="pvLogo"><span>Logo file</span></div>
+    </div>
+    <div class="head"><span>All sizes</span><button class="text" id="pvFree" aria-pressed="true"></button></div>
+    <div id="pvLook"></div>
+    <div class="set" id="pvParts"><span>Show</span><div class="seg" role="group" aria-label="Parts to show"><button data-v="shop">CTA</button><button data-v="website">Website</button></div></div>
+  </section>
+  <section data-view="result" hidden>
+    <div class="head" id="reportHead"><span id="reportSum"></span></div>
+    <div id="reportList"></div>
+  </section>
+</main>
+<footer>
+  <button id="more" aria-expanded="false" aria-controls="settings"><b>Settings</b><span id="sum"></span><svg viewBox="0 0 16 16"><path d="M4 10l4-4 4 4"/></svg></button>
+  <div id="settings" hidden>
+    <div id="look">
+    <div class="set size" data-size="logoSize"><span>Logo</span><input type="range" min="0" max="100" step="1" value="80" id="logoSize" aria-label="Logo size, 100 is as wide as the design allows"><button class="text" title="Let the tool choose the size">Auto</button></div>
+    <div class="set size" data-size="tagSize"><span>Tagline</span><input type="range" min="0" max="100" step="1" value="80" id="tagSize" aria-label="Tagline size, 100 is as wide as the design allows"><button class="text" title="Let the tool choose the size">Auto</button></div>
+    <div class="set size" data-size="mainSize"><span>Main object</span><input type="range" min="0" max="100" step="1" value="80" id="mainSize" aria-label="Main object size, 100 is as wide as the design allows"><button class="text" title="Let the tool choose the size">Auto</button></div>
+    <div class="set"><span>Spacing</span><div class="seg" id="space" role="group" aria-label="Spacing"><button data-v="tight">Tight</button><button data-v="normal">Normal</button><button data-v="airy">Airy</button></div></div>
+    <div class="set"><span>Lines</span><div class="seg" id="lines" role="group" aria-label="Lines in the tagline"><button data-v="0">Auto</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button></div></div>
+    <label class="set"><span>Kashida</span><input type="checkbox" id="kashida"><em>stretch the Arabic lines</em></label>
+    <div class="set"><span>Flip</span><div class="seg" id="flip" role="group" aria-label="Flip the design"><button data-v="flip" title="The copy and the picture change sides"><svg viewBox="0 0 16 16"><path d="M5 4L2 7l3 3M2 7h7M11 6l3 3-3 3M14 9H7"/></svg>Sides</button><button data-v="mirror" title="Left and right of the background photo are swapped"><svg viewBox="0 0 16 16"><path d="M8 2v12M6 4.5L2 12h4zM10 4.5L14 12h-4z"/></svg>Picture</button></div></div>
+    <label class="set"><span>Rearrange</span><input type="checkbox" id="rearrange"><em>when the shape changes</em></label>
+    </div>
+    <div class="set"><span>Colours</span><div class="pair"><button data-c="bg" aria-expanded="false" aria-controls="picker"><i></i>Panel</button><button data-c="hi" aria-expanded="false" aria-controls="picker"><i></i>Buttons</button></div></div>
+    <div id="picker" hidden>
+      <div id="swatches" role="group" aria-label="Ready colours"></div>
+      <div id="shade" tabindex="0" role="slider" aria-label="Strength and brightness, use the arrow keys"><i></i></div>
+      <input id="hue" type="range" min="0" max="359" aria-label="Hue">
+      <div class="line"><input id="hex" type="text" maxlength="7" spellcheck="false" aria-label="Colour code"><button class="text" id="skinReset"></button></div>
+      <p id="skinNote" hidden>These two are too alike, so the buttons use the text colour.</p>
+    </div>
+  </div>
+  <button id="apply" class="soft" hidden>Update these artboards</button>
+  <div id="export" hidden>
+    <div class="set"><span>Export</span><div class="seg" id="formats" role="group" aria-label="File formats, choose one or more"><button data-v="pdf">PDF</button><button data-v="ai">AI</button><button data-v="png">PNG</button><button data-v="jpg">JPG</button></div></div>
+    <div class="set" id="filesRow"><span>Files</span><div class="seg" id="files" role="group" aria-label="Files"><button data-v="each">One per size</button><button data-v="all">One for all</button></div></div>
+    <div class="set" id="ppiRow"><span>Resolution</span><div class="seg" id="ppi" role="group" aria-label="Resolution in pixels per inch"><button data-v="72">72 ppi</button><button data-v="150">150</button><button data-v="300">300</button></div></div>
+    <div class="set" id="backRow"><span>Background</span><div class="seg" id="back" role="group" aria-label="PNG background"><button data-v="clear">Transparent</button><button data-v="white">White</button></div></div>
+    <p id="exportNote"></p>
+  </div>
+  <div id="splitBox" hidden>
+    <div class="set"><span>Open in</span><div class="seg" id="split" role="group" aria-label="Files to make"><button data-v="one" title="Every artboard in one new file">One file</button><button data-v="tab" title="A file for each tab, such as Social or Print">By tab</button><button data-v="title" title="A file for each size title, such as Instagram or Roll ups">By title</button></div></div>
+    <p id="splitNote"></p>
+  </div>
+  <div id="act"><button id="go"></button></div>
+  <div id="bar" hidden><i></i></div>
+  <div id="status" role="status"></div>
+  <p id="thanks">Thanks to Ahmed Ota, whose OTA Resize tool helped create this.</p>
+</footer>
+<script>window.onerror = function (m) { var s = document.getElementById('status'); s.className = 'bad'; s.textContent = 'The panel could not start: ' + m; };</script>
+<script src="jsx/presets.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+MH RESIZE FREE FULL: NOTE FOR THE IT DEPARTMENT
+
+What it is
+  A panel for Adobe Illustrator (an Adobe CEP extension: HTML, JavaScript and ExtendScript). It resizes
+  a design to many artboard sizes. It has no program files of its own, adds no service, needs no
+  administrator rights and makes no network connections.
+
+Where it is installed
+  %APPDATA%\Adobe\CEP\extensions\com.mh.resize.full
+
+What is blocked
+  The panel is not signed, so Adobe apps open it only when this per-user setting is present. On this PC
+  registry editing is turned off by policy, so the installer could not save it.
+
+  Key     HKEY_CURRENT_USER\Software\Adobe\CSXS.11, CSXS.12 and CSXS.13
+  Name    PlayerDebugMode
+  Type    REG_SZ
+  Data    1
+
+What to consider
+  The setting applies to every Adobe app of that user and lets them load any unsigned CEP extension, not
+  only this one. Please review the files in the Panel folder first; they are plain text. If you prefer not
+  to allow unsigned extensions, the user can run "MH Resize Free Full.jsx" in Illustrator with
+  File > Scripts > Other Script, which needs no setting and no installation.
+
+To remove it
+  Delete the folder above and the PlayerDebugMode values.
