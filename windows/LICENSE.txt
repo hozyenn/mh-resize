@@ -1,0 +1,54 @@
+MH RESIZE FREE FULL LICENCE
+
+Copyright (c) 2026 Magdee Hozyen, MH Solution (solutionbymh.com).
+All rights reserved.
+
+MH Resize, including its scripts, panel, code, icons, installers,
+documentation and the MH Resize and MH Solution names and logos
+(together, "the Software"), is owned by Magdee Hozyen and protected by
+copyright law. The Software is licensed, not sold.
+
+1. WHAT YOU MAY DO
+   You may, free of charge:
+   a. download the Software from solutionbymh.com or
+      github.com/hozyenn/mh-resize;
+   b. install it on computers that you or your organisation use;
+   c. use it for personal and commercial design work.
+
+2. WHAT YOU MAY NOT DO
+   Without written permission from Magdee Hozyen, you may not:
+   a. sell, rent, lease or charge for the Software, alone or bundled
+      with other products or services;
+   b. publish, share or distribute modified versions of the Software,
+      or publish it, or work based on it, under another name;
+   c. upload or redistribute the Software on other websites, stores,
+      marketplaces or file-sharing services (link to solutionbymh.com
+      instead);
+   d. remove or change any copyright notice, licence text, or the
+      MH Solution / MH Resize names in the Software;
+   e. use the MH Solution or MH Resize names or logos to promote your
+      own products.
+   Reading the source code to learn from it, or changing it for your
+   own private use, is allowed, as long as you do not share the
+   changed version.
+
+3. YOUR WORK
+   Designs and files you create with the Software belong to you.
+   This licence gives Magdee Hozyen no rights over your work.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE.
+   ALWAYS KEEP A COPY OF YOUR FILES. IN NO EVENT SHALL MAGDEE HOZYEN
+   OR MH SOLUTION BE LIABLE FOR ANY CLAIM, DAMAGE, DATA LOSS OR OTHER
+   LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+5. TRADEMARKS
+   Adobe and Illustrator are trademarks of Adobe Inc. MH Solution is
+   not affiliated with or endorsed by Adobe.
+
+6. ENDING THIS LICENCE
+   If you break these terms, your permission to use the Software ends
+   automatically and you must delete your copies.
+
+Permission requests and questions: hello@solutionbymh.com

@@ -40,6 +40,14 @@ Requires Adobe Illustrator 2022 (version 26) or newer.
 3. Commit, and update "Current version" above. The download links here and on solutionbymh.com serve the new files straight away.
 4. Optional: tag the commit (for example `v3.11`) so the old version stays easy to find.
 
+## Licence and copyright
+
+© 2026 Magdee Hozyen, MH Solution. All rights reserved.
+
+MH Resize is free to download and use for personal and commercial design work. It may not be sold, redistributed, re-uploaded elsewhere or shared in modified form. Full terms: [LICENSE.txt](LICENSE.txt) and [solutionbymh.com/terms.html](https://solutionbymh.com/terms.html).
+
+Adobe and Illustrator are trademarks of Adobe Inc. MH Solution is not affiliated with Adobe.
+
 ## Contact
 
 hello@solutionbymh.com
