@@ -12,11 +12,11 @@ Always the newest version:
 
 | File | For |
 | --- | --- |
-| [MH-Resize.zxp](https://github.com/hozyenn/mh-resize/releases/latest/download/MH-Resize.zxp) | Signed extension, Mac and Windows |
-| [MH-Resize-Mac.zip](https://github.com/hozyenn/mh-resize/releases/latest/download/MH-Resize-Mac.zip) | Panel and script with a Mac installer |
-| [MH-Resize-Windows.zip](https://github.com/hozyenn/mh-resize/releases/latest/download/MH-Resize-Windows.zip) | Panel and script with a Windows installer |
+| [MH-Resize.zxp](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize.zxp) | Signed extension, Mac and Windows |
+| [MH-Resize-Mac.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Mac.zip) | Panel and script with a Mac installer |
+| [MH-Resize-Windows.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Windows.zip) | Panel and script with a Windows installer |
 
-All versions: [Releases](https://github.com/hozyenn/mh-resize/releases)
+Current version: **3.10**. Earlier versions: see [Tags](https://github.com/hozyenn/mh-resize/tags) and pick a version to browse its `dist/` folder.
 
 ## Install
 
@@ -30,13 +30,15 @@ Requires Adobe Illustrator 2022 (version 26) or newer.
 
 ## Folders
 
+- `dist/`: the three download files for the current version. The website links here.
 - `mac/` and `windows/`: the panel (`Panel/com.mh.resize.full`), the standalone script, installers and read-me for each system.
 
 ## Publishing a new version
 
-1. Update the files in `mac/` and `windows/` and commit.
-2. On GitHub, go to **Releases › Draft a new release**, tag it (for example `v3.11`) and attach the three files, keeping these exact names: `MH-Resize.zxp`, `MH-Resize-Mac.zip`, `MH-Resize-Windows.zip`.
-3. Publish. The download links here and on solutionbymh.com switch to the new version automatically.
+1. Update the files in `mac/` and `windows/`.
+2. Replace the three files in `dist/`, keeping these exact names: `MH-Resize.zxp`, `MH-Resize-Mac.zip`, `MH-Resize-Windows.zip`. On github.com you can do this with **Add file › Upload files** inside the `dist` folder.
+3. Commit, and update "Current version" above. The download links here and on solutionbymh.com serve the new files straight away.
+4. Optional: tag the commit (for example `v3.11`) so the old version stays easy to find.
 
 ## Contact
 
