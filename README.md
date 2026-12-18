@@ -16,7 +16,7 @@ Always the newest version:
 | [MH-Resize-Mac.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Mac.zip) | Panel and script with a Mac installer |
 | [MH-Resize-Windows.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Windows.zip) | Panel and script with a Windows installer |
 
-Current version: **3.10**. Earlier versions: see [Tags](https://github.com/hozyenn/mh-resize/tags) and pick a version to browse its `dist/` folder.
+Current version: **3.10**. Earlier versions: open the [history of dist/](https://github.com/hozyenn/mh-resize/commits/main/dist) and browse the files at that point.
 
 ## Install
 
