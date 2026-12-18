@@ -173,4 +173,4 @@ GOOD TO KNOW
   For the panel, edit presets.js, then install again.
 
 THANKS
-Thanks to Ahmed Ota, whose OTA Resize tool helped create this.
+© 2026 Magdee Hozyen, MH Solution. All rights reserved. Questions and feedback: hello@solutionbymh.com

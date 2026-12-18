@@ -3508,7 +3508,7 @@ var MHR = (function () {
   function share(t) { var v = parseFloat(t.text); return v >= 0 ? Math.min(1, v / 100) : null; }
   row3.add('statictext', undefined, 'Open in:'); spl = row3.add('dropdownlist', undefined, ['One file', 'A file for each tab', 'A file for each title']); spl.selection = 0;
   fl = row3.add('checkbox', undefined, 'Flip sides'); mi = row3.add('checkbox', undefined, 'Flip the photo');
-  w.add('statictext', undefined, 'Thanks to Ahmed Ota, whose OTA Resize tool helped create this.');
+  w.add('statictext', undefined, '\u00A9 2026 MH Solution. All rights reserved. hello@solutionbymh.com');
   b = w.add('group'); b.alignment = 'right';
   b.add('button', undefined, 'Cancel', { name: 'cancel' }); // Without the name 'ok', Enter in the search box does not start the artboards.
   b.add('button', undefined, 'Create artboards').onClick = function () { w.close(1); };
