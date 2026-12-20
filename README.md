@@ -8,15 +8,15 @@ By [MH Solution](https://solutionbymh.com) · [MH Resize page](https://solutionb
 
 ## Download
 
-Always the newest version:
+Current version: **4.1**
 
 | File | For |
 | --- | --- |
-| [MH-Resize.zxp](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize.zxp) | Signed extension, Mac and Windows |
-| [MH-Resize-Mac.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Mac.zip) | Panel and script with a Mac installer |
-| [MH-Resize-Windows.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Windows.zip) | Panel and script with a Windows installer |
+| [MH-Resize-4.1.zxp](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-4.1.zxp) | Signed extension, Mac and Windows |
+| [MH-Resize-4.1-Mac.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-4.1-Mac.zip) | Panel and script with a Mac installer |
+| [MH-Resize-4.1-Windows.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-4.1-Windows.zip) | Panel and script with a Windows installer |
 
-Current version: **4.1**. Earlier versions: open the [history of dist/](https://github.com/hozyenn/mh-resize/commits/main/dist) and browse the files at that point.
+The newest version is always on [solutionbymh.com/mh-resize.html](https://solutionbymh.com/mh-resize.html). Earlier versions: open the [history of dist/](https://github.com/hozyenn/mh-resize/commits/main/dist) and browse the files at that point.
 
 ## Install
 
@@ -35,19 +35,19 @@ Requires Adobe Illustrator 2022 (version 26) or newer.
 
 ## Publishing a new version
 
+Every download file carries its version number, and `dist/latest.json` tells the website which version is current. To publish, for example, version 4.2:
+
 1. Update the files in `mac/` and `windows/`.
-2. Replace the three files in `dist/`, keeping these exact names: `MH-Resize.zxp`, `MH-Resize-Mac.zip`, `MH-Resize-Windows.zip`. On github.com you can do this with **Add file › Upload files** inside the `dist` folder.
-3. Commit, and update "Current version" above. The download links here and on solutionbymh.com serve the new files straight away.
-4. Optional: tag the commit (for example `v3.11`) so the old version stays easy to find.
+2. In `dist/`, upload the new files named with the version: `MH-Resize-4.2-Mac.zip`, `MH-Resize-4.2-Windows.zip` and `MH-Resize-4.2.zxp`. On github.com use **Add file › Upload files** inside the `dist` folder. Delete the old version's three files (they stay in the history).
+3. Edit `dist/latest.json` and change the four values to the new version and file names:
+   ```json
+   {
+     "version": "4.2",
+     "mac": "MH-Resize-4.2-Mac.zip",
+     "windows": "MH-Resize-4.2-Windows.zip",
+     "zxp": "MH-Resize-4.2.zxp"
+   }
+   ```
+4. Commit, and update "Current version" and the links in the Download table above.
 
-## Licence and copyright
-
-© 2026 Magdee Hozyen, MH Solution. All rights reserved.
-
-MH Resize is free to download and use for personal and commercial design work. It may not be sold, redistributed, re-uploaded elsewhere or shared in modified form. Full terms: [LICENSE.txt](LICENSE.txt) and [solutionbymh.com/terms.html](https://solutionbymh.com/terms.html).
-
-Adobe and Illustrator are trademarks of Adobe Inc. MH Solution is not affiliated with Adobe.
-
-## Contact
-
-hello@solutionbymh.com
+The buttons on solutionbymh.com read `latest.json`, so they download the new files and show the new version number straight away. Upload the files before you edit `latest.json`, so the website never points at a file that isn't there yet.
