@@ -5,6 +5,9 @@ TRY IT WITHOUT INSTALLING
 In Illustrator: File > Scripts > Other Script, then choose "MH Resize Free Full.jsx".
 This is the simple window version. It uses the same layout engine as the panel.
 
+WATCH HOW TO INSTALL (1 MINUTE VIDEO)
+https://solutionbymh.com/mh-resize.html#howto
+
 INSTALL THE PANEL (MAC)
 1. Double-click "Install on Mac.command". If macOS blocks it, right-click it and choose Open,
    or allow it in System Settings > Privacy & Security.

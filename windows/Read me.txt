@@ -5,6 +5,9 @@ TRY IT WITHOUT INSTALLING
 In Illustrator: File > Scripts > Other Script, then choose "MH Resize Free Full.jsx".
 This is the simple window version. It uses the same layout engine as the panel.
 
+WATCH HOW TO INSTALL (1 MINUTE VIDEO)
+https://solutionbymh.com/mh-resize.html#howto
+
 INSTALL THE PANEL (WINDOWS)
 1. Right-click the ZIP, choose Extract All, and open the new folder. It does not work from inside the ZIP.
 2. Close Illustrator.
