@@ -2693,7 +2693,7 @@ var MHR = (function () {
     }
     if (!P) P = squeeze(sizes);
     if (!P) {
-      throw new Error('These sizes do not fit on one Illustrator canvas. Under Open in, choose By tab or By title.');
+      throw new Error('These sizes do not fit on one Illustrator canvas. Under Open in, choose Tab, Title or Artboard.');
     }
     return P;
   }

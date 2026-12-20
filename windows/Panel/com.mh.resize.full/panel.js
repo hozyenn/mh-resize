@@ -112,17 +112,17 @@ function drawSizes() {
   }
   count();
 }
-// The files one run makes: one for all, or one for each tab or size title. [{ name, sizes }]
+// The files one run makes: one for all, or one for each tab, size title or artboard. [{ name, sizes }]
 function filesFor(list) {
-  const by = st.split === 'tab' ? (s) => s.tab : (st.split === 'title' ? (s) => s.group : () => ''), out = [];
+  const by = st.split === 'tab' ? (s) => s.tab : st.split === 'title' ? (s) => s.group : st.split === 'board' ? (s) => s.label : () => '', out = [];
   for (const s of list) { const k = by(s), f = out.find((x) => x.name === k); if (f) f.sizes.push(s); else out.push({ name: k, sizes: [s] }); }
   return out;
 }
 function drawSplit(list) {
-  $('splitBox').hidden = view === 'result' || new Set(list.map((s) => s.group)).size < 2; if ($('splitBox').hidden) return;
+  $('splitBox').hidden = view === 'result'; if ($('splitBox').hidden) return;
   $('split').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === (st.split || 'one')));
   const names = filesFor(list).map((f) => f.name), n = names.length;
-  $('splitNote').textContent = st.split === 'tab' || st.split === 'title' ? `${n} file${n > 1 ? 's' : ''}: ${n > 4 ? names.slice(0, 3).join(', ') + ` and ${n - 3} more` : names.join(', ')}` : '';
+  $('splitNote').textContent = st.split && st.split !== 'one' && n ? `${n} file${n > 1 ? 's' : ''}: ${n > 4 ? names.slice(0, 3).join(', ') + ` and ${n - 3} more` : names.join(', ')}` : '';
 }
 const chosen = () => sizes().filter((s) => st.on.includes(s.label));
 function count() {

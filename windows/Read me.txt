@@ -1,4 +1,4 @@
-﻿MH RESIZE FREE FULL 3.10 FOR ILLUSTRATOR ON WINDOWS
+﻿MH RESIZE FREE FULL 4.1 FOR ILLUSTRATOR ON WINDOWS
 One design in, one new document out, with an artboard for every size you pick.
 
 TRY IT WITHOUT INSTALLING
@@ -28,8 +28,8 @@ USE
    spacing, sizes, lines, kashida or flip there, and the picture follows. Layout and Logo under "This
    size only" are remembered for that size. Illustrator opens a temporary document for this and closes it
    when you leave Preview. Your design is not changed.
-5. When your sizes come from different titles, choose under "Open in" how to open them: One file, By tab (a
-   file for Social, one for Print) or By title (a file for Instagram, one for Roll ups). All the artboards of
+5. Under "Open in", choose how to open the new sizes: One file, Tab (a file for Social, one for
+   Print), Title (a file for Instagram, one for Roll ups) or Artboard (every size in its own file). All the artboards of
    a title are together in its file. Result shows them under the same headings, and Show file brings one to
    the front. Edits, Update and Export work across all the files. Illustrator calls new files Untitled until
    you save them; the files you export carry the title.

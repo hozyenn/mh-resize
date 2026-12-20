@@ -223,5 +223,9 @@ footer { flex:none; padding:0 14px 12px; border-top:1px solid var(--line); }
 #pvNext { right:4px; }
 #pvTurn { padding:6px 14px 0; text-align:center; color:var(--dim); }
 #pvTurn:empty { display:none; }
+#by { margin:6px 0 0; color:var(--dim); font-size:10px; line-height:1.45; text-align:center; }
+#by a { color:inherit; }
+#by a:hover { color:var(--fg); }
 #thanks { margin:8px 0 0; color:var(--dim); font-size:10px; line-height:1.35; text-align:center; }
-#splitBox { padding:8px 0 8px; } #splitNote { margin:4px 0 0 76px; color:var(--dim); } #splitNote:empty { display:none; }
+#splitBox { padding:8px 0 8px; } #split button { white-space:nowrap; padding-left:6px; padding-right:6px; }
+@media (max-width:330px) { #splitBox .set { flex-wrap:wrap; } #splitBox .set > span { width:100%; } #splitBox .seg { width:100%; } #splitBox #splitNote { margin-left:0; } } #splitNote { margin:4px 0 0 76px; color:var(--dim); } #splitNote:empty { display:none; }

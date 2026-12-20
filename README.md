@@ -2,7 +2,7 @@
 
 **One design in. Every campaign size out.**
 
-MH Resize turns one Illustrator design into every size a campaign needs: social posts, stories, GDN banners, POSM, façade stickers, flags and flex prints. It picks the right logo for each shape, keeps safe areas, breaks Arabic taglines into 1 to 3 lines (with optional kashida) and exports AI, PDF, PNG and JPG into tidy folders.
+MH Resize turns one Illustrator design into every size a campaign needs: social posts, stories, GDN banners, POSM, façade stickers, flags and flex prints. It picks the right logo for each shape, keeps safe areas, breaks Arabic taglines into 1 to 3 lines (with optional kashida) and exports AI, PDF, PNG and JPG into tidy folders. Open the new sizes in one file, or in a file for each tab, title or artboard.
 
 By [MH Solution](https://solutionbymh.com) · [MH Resize page](https://solutionbymh.com/mh-resize.html)
 
@@ -16,7 +16,7 @@ Always the newest version:
 | [MH-Resize-Mac.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Mac.zip) | Panel and script with a Mac installer |
 | [MH-Resize-Windows.zip](https://github.com/hozyenn/mh-resize/raw/main/dist/MH-Resize-Windows.zip) | Panel and script with a Windows installer |
 
-Current version: **3.10**. Earlier versions: open the [history of dist/](https://github.com/hozyenn/mh-resize/commits/main/dist) and browse the files at that point.
+Current version: **4.1**. Earlier versions: open the [history of dist/](https://github.com/hozyenn/mh-resize/commits/main/dist) and browse the files at that point.
 
 ## Install
 

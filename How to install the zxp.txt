@@ -1,4 +1,4 @@
-HOW TO INSTALL MH RESIZE FREE FULL 3.10 (.zxp, WINDOWS AND MAC)
+HOW TO INSTALL MH RESIZE FREE FULL 4.1 (.zxp, WINDOWS AND MAC)
 
 BEFORE YOU START
 1. Close Illustrator and make sure the Creative Cloud desktop app is installed and running.
@@ -6,7 +6,7 @@ BEFORE YOU START
    Windows: run "Uninstall on Windows.bat". Mac: run "Uninstall on Mac.command".
 
 INSTALL
-1. Double-click "MH Resize Free Full 3.10.zxp". Creative Cloud should offer to install it.
+1. Double-click "MH Resize Free Full 4.1.zxp". Creative Cloud should offer to install it.
    It may warn that the plugin does not come from the Adobe marketplace. That is expected.
 2. If it says it cannot open files of this type, right-click the file, choose Open with, then
    Unified Plugin Installer Agent.

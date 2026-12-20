@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.mh.resize.full" ExtensionBundleVersion="3.10.0" ExtensionBundleName="MH Resize Free Full" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.mh.resize.full" ExtensionBundleVersion="4.1.0" ExtensionBundleName="MH Resize Free Full" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ExtensionList>
-    <Extension Id="com.mh.resize.full.panel" Version="3.10.0"/>
+    <Extension Id="com.mh.resize.full.panel" Version="4.1.0"/>
   </ExtensionList>
   <ExecutionEnvironment>
     <HostList>

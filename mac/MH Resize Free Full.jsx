@@ -2693,7 +2693,7 @@ var MHR = (function () {
     }
     if (!P) P = squeeze(sizes);
     if (!P) {
-      throw new Error('These sizes do not fit on one Illustrator canvas. Under Open in, choose By tab or By title.');
+      throw new Error('These sizes do not fit on one Illustrator canvas. Under Open in, choose Tab, Title or Artboard.');
     }
     return P;
   }
@@ -3506,7 +3506,7 @@ var MHR = (function () {
   row2.add('statictext', undefined, 'Tagline:'); ts = row2.add('edittext', undefined, 'Auto'); ts.characters = 4;
   row2.add('statictext', undefined, 'Main object:'); ms = row2.add('edittext', undefined, 'Auto'); ms.characters = 4;
   function share(t) { var v = parseFloat(t.text); return v >= 0 ? Math.min(1, v / 100) : null; }
-  row3.add('statictext', undefined, 'Open in:'); spl = row3.add('dropdownlist', undefined, ['One file', 'A file for each tab', 'A file for each title']); spl.selection = 0;
+  row3.add('statictext', undefined, 'Open in:'); spl = row3.add('dropdownlist', undefined, ['One file', 'A file for each tab', 'A file for each title', 'A file for each artboard']); spl.selection = 0;
   fl = row3.add('checkbox', undefined, 'Flip sides'); mi = row3.add('checkbox', undefined, 'Flip the photo');
   w.add('statictext', undefined, '\u00A9 2026 MH Solution. All rights reserved. hello@solutionbymh.com');
   b = w.add('group'); b.alignment = 'right';
@@ -3520,7 +3520,7 @@ var MHR = (function () {
   try {
     // One file for everything, or one for each tab or size title.
     var sets = [], at = {}, key;
-    for (i = 0; i < sizes.length; i++) { key = spl.selection.index ? (spl.selection.index === 1 ? sizes[i].tab : sizes[i].group) : ''; if (!at.hasOwnProperty(key)) { at[key] = sets.length; sets.push({ name: key, sizes: [] }); } sets[at[key]].sizes.push(sizes[i]); }
+    for (i = 0; i < sizes.length; i++) { key = [ '', sizes[i].tab, sizes[i].group, sizes[i].label ][spl.selection.index]; if (!at.hasOwnProperty(key)) { at[key] = sets.length; sets.push({ name: key, sizes: [] }); } sets[at[key]].sizes.push(sizes[i]); }
     ui = new Window('palette', MHR_EDITION.name); ui.bar = ui.add('progressbar', [0, 0, 280, 10], 0, sizes.length); ui.show();
     for (s = 0; s < sets.length; s++) {
       start = MHR.raw.begin({ sizes: sets[s].sizes, file: sets[s].name, more: s > 0, roles: {}, pins: {}, logos: lv.value, rearrange: re.value, layout: { space: ['tight', 'normal', 'airy'][sp.selection.index], kashida: ka.value, lines: li.selection.index, flip: fl.value, mirror: mi.value, logoSize: share(lg), tagSize: share(ts), mainSize: share(ms) } });
